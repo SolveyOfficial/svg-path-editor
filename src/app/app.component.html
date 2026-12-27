@@ -13,6 +13,12 @@
         <mat-icon>arrow_left</mat-icon>
       </button>
       <div class="left-column" cdk-scrollable>
+        <nav class="home" aria-label="Solvey">
+          <a href="https://solvey.in/" target="_blank" rel="noopener" aria-label="Solvey, start page">
+            <mat-icon svgIcon="solvey"></mat-icon> solvey.
+          </a>
+          <a href="https://solvey.in/tools/" target="_blank" rel="noopener">All free tools</a>
+        </nav>
         <app-expandable
           panelTitle="Path"
           [panelInfo]="rawPath.length.toString()"
@@ -675,9 +681,6 @@
 
 @if (isLeftPanelOpened) {
   <div class="footer">
-    <a href="https://solvey.in" target="_blank" rel="noopener">
-      <mat-icon svgIcon="solvey"></mat-icon> Solvey
-    </a>
     <a href="LICENSES.txt" target="_blank">
       <mat-icon>description</mat-icon> Licences
     </a>
