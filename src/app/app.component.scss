@@ -26,13 +26,44 @@
         color:#9f9fa9;
         fill:#9f9fa9;
         &:hover {
-            color:#da66ff;
-            fill:#da66ff;
+            color:#fff;
+            fill:#fff;
         }
         .mat-icon {
             width:20px;
             height: 20px;
             margin:4px 8px 4px 0;
+        }
+    }
+}
+/* The way back to the website */
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 56px;
+    padding: 0 14px;
+    background-color: #000;
+    a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        color: #d6d5dd;
+        font-size: 14px;
+        text-decoration: none;
+        &:hover {
+            color: #fff;
+        }
+        &:first-child {
+            color: #fff;
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+        .mat-icon {
+            width: 26px;
+            height: 26px;
+            margin-right: 8px;
         }
     }
 }
